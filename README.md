@@ -2,7 +2,7 @@
 
 **同一张封面，放进一屏推荐卡片里，还能一眼认出来吗？** 把自己的图和标题放进模拟首页，换一批邻图，再缩到手机双列里看。无需登录，不会发布到 B 站。
 
-[打开在线预览](https://soberbw-hash.github.io/bilibili-cover-preview/) · [下载离线项目](https://github.com/soberbw-hash/bilibili-cover-preview/archive/refs/heads/main.zip) · [本地启动](#local) · [截图问题](#faq)
+[打开在线预览](https://soberbw.github.io/bilibili-cover-preview/) · [下载离线项目](https://github.com/soberbw/bilibili-cover-preview/archive/refs/heads/main.zip) · [本地启动](#local) · [截图问题](#faq)
 
 ## 先看一眼成片会出现在哪里
 
